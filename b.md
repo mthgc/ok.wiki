@@ -18,9 +18,9 @@ De início é necessário verificar se os requisitos de software necessários pa
 
 Caso não estejam instalados os itens ou parte deles, é necessário executar os comandos a seguir para que ocorra a instalação dos softwares necessários para executar corretamente a biblioteca vSDNEmul. Primeiro acessar o diretório e depois instalar os requisitos:
 
- `cd vsdnemul`
+ `cd vsdnemul 
 
- `pip3 install -r requirements.txt`
+pip3 install -r requirements.txt`
 
 Entretanto, caso os softwares estejam de acordo com o necessário, então basta seguir a instalação. Primeiro acessar o diretório vsdnemul e, em seguida,  executar o comando de instalação da biblioteca vSDNEmul.
 
